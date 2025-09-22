@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EduPress — Login / Register</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+
+  
+  <header>
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><img src="./assets/img/LOGO (1).png" alt="EduPress"></a>
+      <button id="navToggle">☰</button>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li class="nav-item" id="pageItem">
+            <button class="nav-btn" id="pageToggle">Page <span class="caret">▾</span></button>
+            <div class="dropdown-menu">
+              <a href="map.html">Map</a>
+              <a href="faq.html">FAQs</a>
+            </div>
+          </li>
+          <li><a href="#">Premium Theme</a></li>
+          <li><a href="login.html" class="active">Login / Register</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <div class="breadcrumb">
+    <div class="container"> <a href="index.html">Homepage</a> › Login / Register </div>
+  </div>
+
+
+  <section class="auth-section">
+    <div class="container">
+      <div class="auth-grid">
+   
+        <div class="auth-box">
+          <h2>Login</h2>
+          <form>
+            <input type="text" placeholder="Email or username*" required>
+            <input type="password" placeholder="Password*" required>
+            <label><input type="checkbox"> Remember me</label>
+            <button type="submit">Login</button>
+            <p><a href="#">Lost your password?</a></p>
+          </form>
+        </div>
+      
+        <div class="auth-box">
+          <h2>Register</h2>
+          <form>
+            <input type="email" placeholder="Email*" required>
+            <input type="text" placeholder="Username*" required>
+            <input type="password" placeholder="Password*" required>
+            <input type="password" placeholder="Confirm Password*" required>
+            <button type="submit">Register</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+   <footer>
+    <div>
+      <h4>EduPress</h4><br>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    </div>
+    <div>
+      <h4>GET HELP</h4>
+      <a href="#">Contact Us</a><br>
+      <a href="#">All Articles</a><br>
+      <a href="#">FAQ</a>
+    </div>
+    <div>
+      <h4>PROGRAMS</h4>
+      <a href="#">Art & Design</a><br>
+      <a href="#">Business</a><br>
+      <a href="#">IT & Software</a><br>
+      <a href="#">Languages</a><br>
+      <a href="#">Programming</a>
+    </div>
+    <div>
+      <h4>CONTACT US</h4>
+      <p>Address: 2021 Now Design Sr.<br>Tel: +1 222 890-821-9994<br>Mail: support@gmail.com</p>
+    </div>
+  </footer>
+    <div class="copyright">Copyright © 2024 LearnPress LMS | Powered by ThimPress</div>
+</body>
+</html>
